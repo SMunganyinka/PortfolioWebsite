@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="assets/css/variables.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="shortcut icon" href="assets/img/logo-light.svg" type="image/x-icon">
+</head>
+<body>
+  <header>
+    <div>
+     <img id="logo" src="assets/img/Felix.png" alt="" style="width: 50px; height: auto;">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div id="toggle">
+      <div id="toggle-theme">
+        <img src="assets/img/icon-light.svg" alt="">
+      </div>
+      <!-- <div id="toggle-menu">
+        <img src="assets/img/circle-chevron-left-light.svg" alt="">
+      </div> -->
+    </div>
+  </header>
+
+  <div id="overlay" class="overlay"></div>
+  <div id="drawer">
+    <!-- <div id="closeDrawerBtn">
+      <img id="logo" src="assets/img/circle-x-light.svg" alt="">
+    </div> -->
+    <ul>
+      <li><a href="#home">Home</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+
+  <main>
+    <section id="hero" class="container">
+      <h2>Hi, My Name is Shakira</h2>
+      <h4>Full Stack Developer passionate about building digital products that make an impact. 
+        I design, develop, and deploy end-to-end solutions, ensuring scalability, usability, and performance.</h4>
+    </section>
+    <section class="projects">
+      <h3>Projects</h3>
+      <div class="cards">
+        <div class="card">
+          <img src="assets/img/bookapp.png" alt="book app">
+          <div>
+            <h4>Book Search App</h4>
+            <p>An app to help users search different kind of books to read during leisure or for study purpose.</p>
+            <a href="https://bookworm-hub-c6m3.onrender.com/" target="_blank">View</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="assets/img/calc.png" alt="GPA Calculator">
+          <div>
+            <h4>GPA Calculator</h4>
+            <p>A simple GPA Calculator web app that allows users to see GPA updated in realtime with a grade out of 5</p>
+            <a href="https://smunganyinka.github.io/GPA-Calculator/" target="_blank">View</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="assets/img/regex.png" alt="Regex data extraction">
+          <div>
+            <h4>Regex Data Extraction</h4>
+            <p>his project showcases how to extract structured data using Regular Expressions in Python from raw text.</p>
+            <a href="https://github.com/SMunganyinka/alu_regex-data-extraction-SMunganyinka" target="_blank">View</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="assets/img/Reminder.png" alt="currency">
+          <div>
+            <h4>Submission Reminder App</h4>
+            <p>The Submission Reminder App is a shell script-based application designed to help track assignment submissions.</p>
+            <a href="https://github.com/SMunganyinka/submission_reminder_app_SMunganyinka" target="_blank">View</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="assets/img/web.png" alt="website">
+          <div>
+            <h4>Responsive Web Design</h4>
+            <p>A web development approach that ensures a website looks and works well on all screen sizes and devices.</p>
+            <a href="https://github.com/SMunganyinka/alu-web_front_end" target="_blank">View</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="assets/img/programming.png" alt="program">
+          <div>
+            <h4>Higher Level Programming</h4>
+            <p>Programming that is closer to human language and further from the hardware’s machine language.</p>
+            <a href="https://github.com/SMunganyinka/alu-higher_level_programming" target="_blank">View</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="resume-skills">
+    
+      <div id="resume">
+        <h3>Resume</h3>
+        <p><strong>Education:</strong> B.Sc.Software Engineering — African Leadership University</p>
+        <p><strong>Download:</strong> <a href="assets/Shakira Munganyinka Resume.pdf" download>Resume PDF</a></p>
+      </div>
+
+      <div id="skills">
+        <h3>Skills</h3>
+        <ul>
+          <li>HTML5 / CSS3</li>
+          <li>JavaScript</li>
+          <li>React</li>
+          <li>Responsive Design</li>
+          <li>Version Control (Git)</li>
+          <li>Basic UI/UX Principles</li>
+          <li>Node</li>
+        </ul>
+      </div>
+    </section>
+    <section id="contact">
+      <h3>Contact Me</h3>
+      <div class="contact__form-container">
+        <form action="#" class="contact__form" method="post"><input type="hidden" name="form-name" value="form 1">
+          <div class="contact__form-field">
+            <label class="contact__form-label" for="name">Name</label>
+            <input required="" placeholder="Enter Your Name" type="text" class="contact__form-input" name="name" id="name">
+          </div>
+          <div class="contact__form-field">
+            <label class="contact__form-label" for="email">Email</label>
+            <input required="" placeholder="Enter Your Email" type="email" class="contact__form-input" name="email" id="email">
+          </div>
+          <div class="contact__form-field">
+            <label class="contact__form-label" for="message">Message</label>
+            <textarea required="" cols="30" rows="10" class="contact__form-input" placeholder="Enter Your Message" name="message" id="message"></textarea>
+          </div>
+          <button type="submit" class="btn">
+            Submit
+          </button>
+        </form>
+      </div>
+    </section>
+    <div id="formModal" class="modal">
+      <div class="modal-content">
+        <span id="closeModal" class="close"><img src="assets/img/circle-x-light.svg" alt/></span>
+        <p>✅ Your message has been submitted!</p>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <p>Shakira Munganyinka  © 2025</p>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
